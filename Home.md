@@ -25,16 +25,18 @@ There is a backup function, it saves in a specific folder .\android\Omni Notes F
 ### How to import?
 There are import functions for several format (Palm,Outlook,AK notepad, OI notepad...)
 However import from Noteeverything requires the PRO addon, which doesn't work on all devices.
+Using Mybackup (rerware) with previous backup
+https://play.google.com/store/apps/details?id=com.rerware.android.MyBackup&hl=es
 
-So as workaround
- paste/save modified file (backup.tmp /¿¿¿¿notes.db???) to device  ./android/noteeverything/backup
- Install "Note everything" apk (¿¿¿version???) , app will detect previous backup in the folder and will ask for a restore
+`So as workaround¿not working anymore???`
+ `paste/save modified file (backup.tmp /¿¿¿¿notes.db???) to device  ./android/noteeverything/backup`
+ `Install "Note everything" apk (¿¿¿version 4.2.4???) , app will detect previous backup in the folder and will ask for a restore`
 
 
 ### How to export?
 There is not function for this, but there is a backup in:
 ./android/noteeverything/backup
-
+Using Mybackup (rerware)
 
 
 ## DejaOffice 
