@@ -23,9 +23,12 @@ There is a backup function, it saves in a specific folder .\android\Omni Notes F
 ## Noteeverything (free/no PRO addon)
 
 ### How to import?
-There is not function for this, so a trick must be done
- paste/save modified file (backup.tmp) to device  ./android/noteeverything/backup
- Install "Note everything" apk, app will detect previous backup in the folder and will ask for a restore
+There are import functions for several format (Palm,Outlook,AK notepad, OI notepad...)
+However import from Noteeverything requires the PRO addon, which doesn't work on all devices.
+
+So as workaround
+ paste/save modified file (backup.tmp /¿¿¿¿notes.db???) to device  ./android/noteeverything/backup
+ Install "Note everything" apk (¿¿¿version???) , app will detect previous backup in the folder and will ask for a restore
 
 
 ### How to export?
