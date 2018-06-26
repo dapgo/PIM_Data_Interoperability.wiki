@@ -5,6 +5,8 @@ Notepad++
 
 A spreadsheet app (Libreoffice, Excel,etc)
 
+Palm desktop (PIM app gratis, originally for PalmOS devices)
+
 
 ## Database fields and relation between tables
 
