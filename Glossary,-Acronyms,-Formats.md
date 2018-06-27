@@ -4,6 +4,7 @@
 
 **.vcs** (file) extension. vCalendar created by the Internet Mail Consortium (IMC)
 
+**CalDAV** Accessed by HTTP, organizes the data (events, tasks, free-busy info, notes) in directories (collections), where multiple items (format iCalendar) are stored. 
 
 **json**
 
