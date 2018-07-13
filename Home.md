@@ -1,3 +1,5 @@
+[[https://github.com/dapgo/PIM_Data_Interoperability/blob/master/resources/Interoperability_apps_diagram.png|alt=Diagram_PIM_apps]]
+
 # General information
 https://en.wikipedia.org/wiki/Interoperability#Software
 
