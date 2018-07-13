@@ -2,10 +2,10 @@
 
 - [x] A. Solution/Answer (available from v4.4.9)
 
-- [] B. Contact developer Omni-notes - Import/export from/to csv 
+- [ ] B. Contact developer Omni-notes - Import/export from/to csv 
 
-- [] B. Solution/Answer
+- [ ] B. Solution/Answer
 
-- [] C. Contact developer Tasks - Import/export from/to iCalendar(.ics) (To-Do tasks entries) (VTODO entries)
+- [ ] C. Contact developer Tasks - Import/export from/to iCalendar(.ics) (To-Do tasks entries) (VTODO entries)
 
-- [] C. Solution/Answer
+- [ ] C. Solution/Answer
