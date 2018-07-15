@@ -6,6 +6,13 @@ https://en.wikipedia.org/wiki/Interoperability#Software
 
 # Info about some PIM Software/data 
 
+## Simple Calendar (FOSS)
+### How to import/export?
+.ics file
+CalDAV: It requires a syncing app as aCalDAV and an account in a server (like fruux.com)
+
+
+
 ## Omni-notes (FOSS)
 
 ### How to import?
