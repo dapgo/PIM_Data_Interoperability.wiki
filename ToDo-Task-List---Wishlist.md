@@ -1,7 +1,15 @@
 Contributor are welcome to work in following tasks, also they can propose new task from issues
 
 # Wishlist
-- [ ] New logo
+- [ ] A new and nicer logo
+
+
+# Research 
+- [ ] App [aCalendar] (Commercial, Closed source)
+
+- [ ] App [orgzly] (Opensource)
+
+- [ ] App [Notes for Firefox] (Opensource)
 
 
 # Contact developers
@@ -21,9 +29,3 @@ Contributor are welcome to work in following tasks, also they can propose new ta
 
 -  D. Solution/Answer
 
-# Research 
-- [ ] App [aCalendar] (Commercial, Closed source)
-
-- [ ] App [orgzly] (Opensource)
-
-- [ ] App [Notes for Firefox] (Opensource)
