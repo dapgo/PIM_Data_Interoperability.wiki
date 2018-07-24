@@ -6,10 +6,20 @@ https://en.wikipedia.org/wiki/Interoperability#Software
 
 # Info about some PIM Software/data 
 
+## Notes for firefox (FOSS)
+### How to import/export?
+Support sync between Android app and Addon for Firefox
+Addon for Firefox is a webextension, so it is not compatible with legacy extensions a it will not work in old ver of FF or Palemoon.
+Sync: It requires an account in Firefox server 
+
+### How to export?
+Addon saves data in JSON file **storage.js** stored at specific folder .\ejm_ff_profile\browser-extension-data\notes@mozilla.com
+
+
 ## Simple Calendar (FOSS)
 ### How to import/export?
 .ics file
-CalDAV: It requires a syncing app as aCalDAV and an account in a server (like fruux.com)
+CalDAV: It requires a syncing app as aCalDAV/DAVdroid and an account in a Internet server (like fruux.com)
 
 
 
@@ -23,8 +33,6 @@ There is a Restore function, it reads from a specific folder
 
 ### How to export?
 There is a backup function, it saves in a specific folder .\android\Omni Notes Foss\
-
-
 
 
 
