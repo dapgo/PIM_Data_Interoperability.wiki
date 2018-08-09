@@ -14,7 +14,9 @@ Check folder resources
 
 # Software
 
-Libreoffice 
+Libreoffice (Draw)
+GIMP
+SQLiteStudio-3.1.1
 
 
 
