@@ -1,3 +1,5 @@
+[Wikipedia: Software Interoperability](https://en.wikipedia.org/wiki/Interoperability#Software)
+
 [Site is devoted to promoting the iCalendar standard](https://icalendar.org/)
 
 [Open Standards - FSFE](https://fsfe.org/activities/os/def.en.html)
