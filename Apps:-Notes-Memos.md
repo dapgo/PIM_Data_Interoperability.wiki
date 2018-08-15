@@ -10,13 +10,6 @@ Sync: It requires an account in Firefox server
 Addon saves data in JSON file **storage.js** stored at specific folder .\ejm_ff_profile\browser-extension-data\notes@mozilla.com
 
 
-## Simple Calendar (FOSS)
-### How to import/export?
-.ics file
-CalDAV: It requires a syncing app as aCalDAV/DAVdroid and an account in a Internet server (like fruux.com)
-
-
-
 ## Omni-notes (FOSS)
 
 ### How to import?
@@ -27,7 +20,6 @@ There is a Restore function, it reads from a specific folder
 
 ### How to export?
 There is a backup function, it saves in a specific folder .\android\Omni Notes Foss\
-
 
 
 
@@ -50,9 +42,3 @@ There is not function for this, but there is a backup in:
 Using Mybackup (rerware)
 
 
-## DejaOffice 
-
-### How to import?
-   paste/save modified file (companionlink2015-xx-xx).db to device ./android/clusb/
-   rename or delete companionlink.db (Dejaoffice must be closed)
-   rename backup file (companionlink2015-xx-xx).db to companionlink.db
