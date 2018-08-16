@@ -1,4 +1,10 @@
-# Info about some PIM Software/data 
+# Info about Notes and Memos - PIM Software/data 
+
+This is the **worst scenario possible** because there is not an standard for this purpose and every app is using the format they like.
+
+Note that the standard iCalendar support entries of text (VJOURNAL) that is supposed to have an associated date, but having null as date it could be consider just a note. Vjournal entries without date could be treated as notes, and it will allow to sync with CalDAV servers. Unfortunately and AFAIK at the moment there is no apps exporting notes to ical/.ics (vjournal)
+
+
 
 ## Notes for firefox (FOSS)
 ### How to import/export?
