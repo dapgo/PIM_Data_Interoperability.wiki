@@ -2,9 +2,11 @@
 
 This is the **worst scenario possible** because there is not an standard for this purpose and every app is using the format they like.
 
+[[https://github.com/dapgo/PIM_Data_Interoperability/blob/master/docs/resources/table_notes_memos_format_12.png|alt=Apps data formats]]
+
 Note that the standard iCalendar support entries of text (VJOURNAL) that is supposed to have an associated date, but having null as date it could be consider just a note. Vjournal entries without date could be treated as notes, and it will allow to sync with CalDAV servers. Unfortunately and AFAIK at the moment there is no apps exporting notes to ical/.ics (vjournal)
 
-
+[[https://github.com/dapgo/PIM_Data_Interoperability/blob/master/docs/resources/table_notes_memos_features_11.png|alt=Apps features]]
 
 ## Notes for firefox (FOSS)
 ### How to import/export?
